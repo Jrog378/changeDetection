@@ -1,0 +1,13 @@
+n 1077
+ft_vg 0.628  ft 0.609  diff +0.019 [-0.025, 0.059]  | AUC 0.944 vs 0.960 diff -0.017 [-0.036, 0.0]
+   ft_vg     F1 none/minor/major/destroyed [0.758, 0.6, 0.262, 0.891]  per area [0.589, 0.565, 0.65]
+   ft        F1 none/minor/major/destroyed [0.745, 0.577, 0.23, 0.885]  per area [0.523, 0.607, 0.599]
+ft_ES_vg 0.625  ft_ES 0.634  diff -0.009 [-0.06, 0.043]  | AUC 0.954 vs 0.961 diff -0.007 [-0.019, 0.005]
+   ft_ES_vg  F1 none/minor/major/destroyed [0.756, 0.611, 0.207, 0.925]  per area [0.512, 0.614, 0.605]
+   ft_ES     F1 none/minor/major/destroyed [0.747, 0.59, 0.286, 0.911]  per area [0.458, 0.596, 0.671]
+ft_vg 0.628  lp_LB 0.636  diff -0.008 [-0.058, 0.039]  | AUC 0.944 vs 0.951 diff -0.007 [-0.029, 0.014]
+   ft_vg     F1 none/minor/major/destroyed [0.758, 0.6, 0.262, 0.891]  per area [0.589, 0.565, 0.65]
+   lp_LB     F1 none/minor/major/destroyed [0.732, 0.608, 0.271, 0.931]  per area [0.411, 0.622, 0.652]
+ft_ES_vg 0.625  lp_LB 0.636  diff -0.011 [-0.065, 0.044]  | AUC 0.954 vs 0.951 diff +0.003 [-0.018, 0.023]
+   ft_ES_vg  F1 none/minor/major/destroyed [0.756, 0.611, 0.207, 0.925]  per area [0.512, 0.614, 0.605]
+   lp_LB     F1 none/minor/major/destroyed [0.732, 0.608, 0.271, 0.931]  per area [0.411, 0.622, 0.652]

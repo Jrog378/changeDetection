@@ -1,0 +1,22 @@
+  gemma: 31s, prompt 1051 tok, reply 1485 tok, done=stop
+  gemma: 1s, prompt 168 tok, reply 108 tok, done=stop
+{
+ "id": "H3",
+ "metric": "f1_major",
+ "value": {
+  "base": 0.271,
+  "new": 0.263,
+  "diff": -0.009,
+  "ci95": [
+   -0.134,
+   0.122
+  ]
+ },
+ "code_verdict": "inconclusive",
+ "agent": {
+  "verdict": "refuted",
+  "reasoning": "The f1_major difference was -0.009, which is less than the required increase of 0.10.",
+  "next_question": "Since distance to the coast did not improve the model's ability to identify major damage, does building size correlate with the misclassification of major damage as minor damage (e.g., are smaller buildings more likely to be underestimated)?"
+ },
+ "unverified_numbers": []
+}

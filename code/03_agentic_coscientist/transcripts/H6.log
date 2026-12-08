@@ -1,0 +1,56 @@
+  gemma: 42s, prompt 4912 tok, reply 720 tok, done=stop
+  tool 1: summary {}
+  gemma: 8s, prompt 5817 tok, reply 184 tok, done=stop
+  tool 2: errors {"pred": "minor", "true": "major"}
+  gemma: 5s, prompt 7012 tok, reply 58 tok, done=stop
+  tool 3: describe {"var": "elev_m"}
+  gemma: 4s, prompt 7641 tok, reply 81 tok, done=stop
+  tool 4: describe {"var": "zone_VE"}
+  gemma: 9s, prompt 8224 tok, reply 193 tok, done=stop
+  tool 5: describe {"var": "zone_AE"}
+  gemma: 2s, prompt 8919 tok, reply 35 tok, done=stop
+  tool 6: describe {"var": "zone_X"}
+  gemma: 4s, prompt 9455 tok, reply 114 tok, done=stop
+  tool 7: view {"ids": [5, 746, 790, 820, 861, 905, 1031, 1050, 1105, 1196, 1331, 1347, 1362, 1472]}
+  gemma: 41s, prompt 8988 tok, reply 809 tok, done=stop
+  tool 8: variables {}
+  gemma: 4s, prompt 10164 tok, reply 53 tok, done=stop
+  tool 9: describe {"var": "bfe_ft"}
+  gemma: 3s, prompt 10756 tok, reply 53 tok, done=stop
+  tool 10: describe {"var": "coast_m"}
+  gemma: 34s, prompt 11401 tok, reply 827 tok, done=stop
+  tool 11: view {"ids": [1050, 1105, 1196]}
+  gemma: 176s, prompt 11263 tok, reply 4096 tok, done=length
+  gemma: 163s, prompt 11187 tok, reply 3627 tok, done=stop
+  gemma: 5s, prompt 321 tok, reply 241 tok, done=stop
+  gemma: 46s, prompt 9271 tok, reply 903 tok, done=stop
+  gemma: 3s, prompt 319 tok, reply 106 tok, done=stop
+{
+ "id": "H6",
+ "state": "pending_approval",
+ "hyp": {
+  "title": "Underestimation of major damage in buildings with lower base flood elevations",
+  "observation": "Correctly identified major buildings have a higher median base flood elevation (bfe_ft = 13.0) compared to missed major buildings (bfe_ft = 11.0), with the majority of missed major buildings falling at or below 12.0 ft.",
+  "mechanism": "In areas with lower BFE, the storm surge is less likely to cause total structural collapse and more likely to cause \"major\" structural damage (e.g., ground floor failure) while leaving the roof intact. This \"roof-intact\" major damage is visually similar to \"minor\" damage from an overhead perspective, creating a blind spot for the model.",
+  "variables": [
+   {
+    "name": "bfe_ft",
+    "expr": "bfe_ft"
+   }
+  ],
+  "metric": "f1_major",
+  "direction": "increase",
+  "min_effect": 0.13,
+  "refuted_if": "f1_major increase < 0.13"
+ },
+ "critic": {
+  "importance": 5,
+  "falsifiability": 5,
+  "feasibility": 5,
+  "evidence": 5,
+  "novelty": 5,
+  "decision": "PASS",
+  "reasons": "Major damage is the primary weakness of the base model. Identifying a physical proxy (BFE) for \"roof-intact\" structural failure is highly relevant for improving satellite-based assessment."
+ },
+ "variable_errors": []
+}

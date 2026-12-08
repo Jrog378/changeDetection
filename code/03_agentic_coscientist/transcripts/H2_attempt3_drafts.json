@@ -1,0 +1,10 @@
+[
+ {
+  "instruction": "State your hypothesis now. Variables must be existing variable names or arithmetic expressions of them: ['area_m2', 'bfe_ft', 'built_share', 'change_v2', 'change_v2ft', 'change_v3', 'change_v3ft', 'change_v3rgb', 'cloud_bldg_after', 'cloud_bldg_before', 'cloud_crop_after', 'cloud_crop_before', 'coast_m', 'elev_m', 'log1p_main_road_m', 'log1p_road_m', 'log_area_m2', 'water_m', 'zone_AE', 'zone_VE', 'zone_X']. Remember the base model already contains log_area_m2 and built_share.",
+  "text": "title: Underestimation of major damage in buildings further from the coast\nobservation: True major damage buildings that are misclassified (as \"none\" or \"minor\") have a significantly higher median distance to the coast (208.6 m) compared to those correctly classified as \"major\" (91.55 m).\nmechanism: The model likely associates coastal proximity with higher damage severity (due to the concentration of storm surge impacts), leading it to underpredict \"major\" damage for buildings located further inland where damage may be more subtle or caused by different physical processes (e.g., wind).\nvariables: coast_m\nmetric: f1_major\ndirection: increase\nmin_effect: 0.01\nrefuted_if: f1_major does not increase by at least 0.01"
+ },
+ {
+  "instruction": "Review it.",
+  "text": "Importance: 4\nFalsifiability: 5\nFeasibility: 5\nEvidence: 5\nNovelty: 5\n\nDecision: PASS\n\nReasons: The hypothesis is strongly supported by the provided tool results, specifically the contrast in median distance to the coast between correctly classified major damage (91.55m) and misclassified major damage (208.6m). The mechanism is scientifically plausible (storm surge vs. wind damage), the variable is available in the dataset, and the success metric is clearly defined. It is distinct from the previous failed hypothesis regarding building size."
+ }
+]

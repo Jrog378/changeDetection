@@ -1,0 +1,10 @@
+[
+ {
+  "instruction": "State your hypothesis now. Variables must be existing variable names or arithmetic expressions of them: ['area_m2', 'bfe_ft', 'built_share', 'change_v2', 'change_v2ft', 'change_v3', 'change_v3ft', 'change_v3rgb', 'cloud_bldg_after', 'cloud_bldg_before', 'cloud_crop_after', 'cloud_crop_before', 'coast_m', 'elev_m', 'log1p_main_road_m', 'log1p_road_m', 'log_area_m2', 'sar_dvh_121', 'sar_dvh_48', 'sar_dvv_121', 'sar_dvv_48', 'sar_vh_pre', 'sar_vv_pre', 'water_m', 'zone_AE', 'zone_VE', 'zone_X']. Remember the base model already contains log_area_m2 and built_share.",
+  "text": "Title: Underestimation of major damage due to structural failure invisible to optical imagery\nObservation: 26 of 34 true major buildings are misclassified (14 as minor, 9 as none). These misclassified buildings exhibit a SAR VH backscatter change (`sar_dvh_48` median -0.725 dB) that is very similar to correctly classified major buildings (median -0.599 dB) and significantly different from correctly classified \"none\" buildings (median -0.186 dB).\nMechanism: Storm surge causes severe structural failure of the ground floor while the roof remains visually intact; optical models (DINOv2) rely on roof appearance and thus underestimate the damage, whereas SAR backscatter is sensitive to the overall structural change of the building.\nVariables: sar_dvh_48\nMetric: f1_major\nDirection: increase\nMin effect: 0.06\nRefuted if: diff < 0.06"
+ },
+ {
+  "instruction": "Review it.",
+  "text": "Importance: 5\nFalsifiability: 5\nFeasibility: 2\nEvidence: 5\nNovelty: 5\nDecision: REVISE\nReasons: The `min_effect` of 0.06 is inside the stated noise for the `f1_major` metric (which is $\\pm 0.13$ according to the H4 notes), meaning a result of 0.06 would not be statistically distinguishable from noise."
+ }
+]

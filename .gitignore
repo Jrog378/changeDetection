@@ -1,0 +1,16 @@
+# data and weights are linked in README.md, never committed
+data/
+*.safetensors
+*.pt
+*.onnx
+*.npy
+*.npz
+*.tif
+*.tiff
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*dirt*
+*DIRT*
+literature/**/*.pdf
+!literature/literature_review.pdf

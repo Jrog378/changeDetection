@@ -1,0 +1,186 @@
+{
+ "lp_LB": {
+  "macroF1": 0.6357,
+  "damaged vs intact": 0.9541,
+  "any damage vs none": 0.7874,
+  "major vs minor": 0.8084,
+  "major+destroyed vs minor": 0.9357,
+  "destroyed vs major": 0.9465,
+  "macroF1_by_area": {
+   "Boone": 0.4107,
+   "LCSO": 0.6225,
+   "TFD": 0.652
+  }
+ },
+ "vlmB_s1b": {
+  "macroF1": 0.5098,
+  "damaged vs intact": 0.9352,
+  "any damage vs none": 0.726,
+  "major vs minor": 0.6292,
+  "major+destroyed vs minor": 0.8522,
+  "destroyed vs major": 0.9181,
+  "macroF1_by_area": {
+   "Boone": 0.4044,
+   "LCSO": 0.4427,
+   "TFD": 0.5696
+  },
+  "minus_lp_LB": {
+   "macroF1": {
+    "diff": -0.1259,
+    "ci95": [
+     -0.1793,
+     -0.0725
+    ]
+   },
+   "damaged vs intact": {
+    "diff": -0.0188,
+    "ci95": [
+     -0.0402,
+     0.0002
+    ]
+   },
+   "any damage vs none": {
+    "diff": -0.0614,
+    "ci95": [
+     -0.0924,
+     -0.0298
+    ]
+   },
+   "major vs minor": {
+    "diff": -0.1792,
+    "ci95": [
+     -0.3015,
+     -0.0642
+    ]
+   },
+   "major+destroyed vs minor": {
+    "diff": -0.0835,
+    "ci95": [
+     -0.1269,
+     -0.045
+    ]
+   },
+   "destroyed vs major": {
+    "diff": -0.0284,
+    "ci95": [
+     -0.0866,
+     0.0343
+    ]
+   }
+  }
+ },
+ "AVG": {
+  "macroF1": 0.5987,
+  "damaged vs intact": 0.9513,
+  "any damage vs none": 0.7968,
+  "major vs minor": 0.7391,
+  "major+destroyed vs minor": 0.8985,
+  "destroyed vs major": 0.9572,
+  "macroF1_by_area": {
+   "Boone": 0.4337,
+   "LCSO": 0.5881,
+   "TFD": 0.6218
+  },
+  "minus_lp_LB": {
+   "macroF1": {
+    "diff": -0.037,
+    "ci95": [
+     -0.0693,
+     -0.0078
+    ]
+   },
+   "damaged vs intact": {
+    "diff": -0.0028,
+    "ci95": [
+     -0.0136,
+     0.0079
+    ]
+   },
+   "any damage vs none": {
+    "diff": 0.0093,
+    "ci95": [
+     -0.0048,
+     0.0239
+    ]
+   },
+   "major vs minor": {
+    "diff": -0.0693,
+    "ci95": [
+     -0.1444,
+     -0.0024
+    ]
+   },
+   "major+destroyed vs minor": {
+    "diff": -0.0372,
+    "ci95": [
+     -0.0615,
+     -0.0145
+    ]
+   },
+   "destroyed vs major": {
+    "diff": 0.0107,
+    "ci95": [
+     -0.0159,
+     0.0533
+    ]
+   }
+  }
+ },
+ "STACK": {
+  "macroF1": 0.4576,
+  "damaged vs intact": 0.941,
+  "any damage vs none": 0.7455,
+  "major vs minor": 0.7968,
+  "major+destroyed vs minor": 0.9276,
+  "destroyed vs major": 0.8984,
+  "macroF1_by_area": {
+   "Boone": 0.4256,
+   "LCSO": 0.3381,
+   "TFD": 0.5522
+  },
+  "minus_lp_LB": {
+   "macroF1": {
+    "diff": -0.1781,
+    "ci95": [
+     -0.2238,
+     -0.1321
+    ]
+   },
+   "damaged vs intact": {
+    "diff": -0.0131,
+    "ci95": [
+     -0.0236,
+     -0.0032
+    ]
+   },
+   "any damage vs none": {
+    "diff": -0.0419,
+    "ci95": [
+     -0.0599,
+     -0.0256
+    ]
+   },
+   "major vs minor": {
+    "diff": -0.0116,
+    "ci95": [
+     -0.0472,
+     0.0229
+    ]
+   },
+   "major+destroyed vs minor": {
+    "diff": -0.008,
+    "ci95": [
+     -0.0197,
+     0.0033
+    ]
+   },
+   "destroyed vs major": {
+    "diff": -0.0481,
+    "ci95": [
+     -0.0989,
+     -0.0118
+    ]
+   }
+  }
+ }
+}

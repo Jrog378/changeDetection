@@ -1,0 +1,22 @@
+  gemma: 30s, prompt 1323 tok, reply 1657 tok, done=stop
+  gemma: 2s, prompt 216 tok, reply 155 tok, done=stop
+{
+ "id": "H4",
+ "metric": "f1_major",
+ "value": {
+  "base": 0.271,
+  "new": 0.319,
+  "diff": 0.048,
+  "ci95": [
+   -0.041,
+   0.156
+  ]
+ },
+ "code_verdict": "inconclusive",
+ "agent": {
+  "verdict": "refuted",
+  "reasoning": "The increase in f1_major was 0.048, which is below the required min_effect of 0.06. Furthermore, the result is not statistically significant, as the 95% CI [-0.041, 0.156] includes zero.",
+  "next_question": "Since the binary flood zone (zone_VE) did not sufficiently improve the detection of major damage, does the magnitude of SAR backscatter change (e.g., sar_dvv_48), which captures structural changes and flooding regardless of zoning, better distinguish major damage from minor damage?"
+ },
+ "unverified_numbers": []
+}

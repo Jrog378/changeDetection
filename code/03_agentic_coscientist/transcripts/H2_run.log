@@ -1,0 +1,22 @@
+  gemma: 60s, prompt 5257 tok, reply 1287 tok, done=stop
+  gemma: 4s, prompt 241 tok, reply 181 tok, done=stop
+{
+ "id": "H2",
+ "metric": "f1_major",
+ "value": {
+  "base": 0.271,
+  "new": 0.282,
+  "diff": 0.011,
+  "ci95": [
+   -0.094,
+   0.129
+  ]
+ },
+ "code_verdict": "inconclusive",
+ "agent": {
+  "verdict": "refuted",
+  "reasoning": "The f1_major increase was 0.011, which is barely above the min_effect of 0.01. However, the 95% CI is [-0.094, 0.129], indicating the result is statistically indistinguishable from zero and well within the known noise threshold for major F1 (~0.13).",
+  "next_question": "I will investigate whether the underestimation of major damage is related to ground elevation (elev_m), as structural failure (major damage) often occurs at specific surge-depth thresholds relative to the ground level. I will compare the elevation of buildings where major damage was missed (predicted as minor or none) against those correctly identified as major or minor."
+ },
+ "unverified_numbers": []
+}
