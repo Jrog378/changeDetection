@@ -93,7 +93,7 @@ for axx, m, lab in [(ax[1, 0], "DINOv2 ViT-L + linear", "(c)"), (ax[1, 1], "Gemm
     axx.set_xticks(range(4), SHORT); axx.set_yticks(range(4), SHORT)
     axx.set_xlabel("Predicted"); axx.set_ylabel("True (CRASAR-U-DROIDs)")
     axx.set_title(f"{lab} {m}, all three areas", loc="left", fontsize=15)
-fig.tight_layout(); fig.savefig(OUT / "fig_results_panel.png", dpi=300); plt.close(fig)
+fig.tight_layout(); fig.savefig(OUT / "fig_results_panel.png", dpi=300); fig.savefig(OUT / "fig_results_panel.pdf"); plt.close(fig)
 
 # ---------------------------------------------------------------- Figure: panel map
 after = sorted(glob.glob(str(ROOT / "data/Maxar/after/*-visual.tif")))
