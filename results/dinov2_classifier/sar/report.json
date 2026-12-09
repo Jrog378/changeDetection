@@ -1,0 +1,190 @@
+{
+ "noise_floor_median_abs_dB": {
+  "vh": 0.475,
+  "vv": 0.529
+ },
+ "storm_median_abs_dB": {
+  "vh": {
+   "no damage": 0.609,
+   "minor damage": 0.598,
+   "major damage": 1.321,
+   "destroyed": 1.182
+  },
+  "vv": {
+   "no damage": 0.683,
+   "minor damage": 0.692,
+   "major damage": 1.073,
+   "destroyed": 0.906
+  }
+ },
+ "median_change_dB": {
+  "vh": {
+   "Boone": {
+    "no damage": 0.16,
+    "minor damage": 0.12,
+    "major damage": 2.36,
+    "destroyed": 1.47
+   },
+   "LCSO": {
+    "no damage": 0.01,
+    "minor damage": -0.02,
+    "major damage": -0.51,
+    "destroyed": -1.09
+   },
+   "TFD": {
+    "no damage": -0.16,
+    "minor damage": -0.1,
+    "major damage": -0.33,
+    "destroyed": -1.25
+   }
+  },
+  "vv": {
+   "Boone": {
+    "no damage": 0.19,
+    "minor damage": 0.39,
+    "major damage": 0.06,
+    "destroyed": 0.27
+   },
+   "LCSO": {
+    "no damage": 0.14,
+    "minor damage": 0.36,
+    "major damage": 0.05,
+    "destroyed": -0.45
+   },
+   "TFD": {
+    "no damage": 0.12,
+    "minor damage": 0.36,
+    "major damage": 0.73,
+    "destroyed": -0.18
+   }
+  }
+ },
+ "auc": {
+  "damaged_vs_intact": {
+   "dvh": {
+    "all": [
+     0.68,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.703,
+     "-"
+    ]
+   },
+   "dvv": {
+    "all": [
+     0.558,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.564,
+     "-"
+    ]
+   },
+   "noise_vh": {
+    "all": [
+     0.534,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.54,
+     "-"
+    ]
+   },
+   "noise_vv": {
+    "all": [
+     0.505,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.519,
+     "-"
+    ]
+   }
+  },
+  "destroyed_vs_rest": {
+   "dvh": {
+    "all": [
+     0.736,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.754,
+     "-"
+    ]
+   },
+   "dvv": {
+    "all": [
+     0.627,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.64,
+     "-"
+    ]
+   },
+   "noise_vh": {
+    "all": [
+     0.54,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.543,
+     "-"
+    ]
+   },
+   "noise_vv": {
+    "all": [
+     0.509,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.518,
+     "-"
+    ]
+   }
+  },
+  "major_vs_minor": {
+   "dvh": {
+    "all": [
+     0.537,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.58,
+     "-"
+    ]
+   },
+   "dvv": {
+    "all": [
+     0.505,
+     "+"
+    ],
+    "LCSO_TFD": [
+     0.516,
+     "+"
+    ]
+   },
+   "noise_vh": {
+    "all": [
+     0.593,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.592,
+     "-"
+    ]
+   },
+   "noise_vv": {
+    "all": [
+     0.527,
+     "-"
+    ],
+    "LCSO_TFD": [
+     0.5,
+     "+"
+    ]
+   }
+  }
+ }
+}

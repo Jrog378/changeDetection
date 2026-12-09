@@ -1,0 +1,52 @@
+{
+ "lp_LB direct": {
+  "macroF1": 0.636,
+  "major_vs_minor": 0.811,
+  "any_vs_none": 0.787
+ },
+ "b DINO+Gemma": {
+  "macroF1": 0.466,
+  "major_vs_minor": 0.707,
+  "any_vs_none": 0.741
+ },
+ "c Gemma only": {
+  "macroF1": 0.263,
+  "major_vs_minor": 0.597,
+  "any_vs_none": 0.623
+ },
+ "Gemma zero-shot class": {
+  "macroF1": 0.038,
+  "major_vs_minor": 0.573,
+  "any_vs_none": 0.573
+ },
+ "b DINO+Gemma minus lp_LB macroF1": [
+  -0.17,
+  -0.214,
+  -0.124
+ ],
+ "b DINO+Gemma minus lp_LB major_vs_minor": [
+  -0.105,
+  -0.194,
+  -0.028
+ ],
+ "b DINO+Gemma minus lp_LB any_vs_none": [
+  -0.047,
+  -0.067,
+  -0.028
+ ],
+ "c Gemma only minus lp_LB macroF1": [
+  -0.373,
+  -0.419,
+  -0.323
+ ],
+ "c Gemma only minus lp_LB major_vs_minor": [
+  -0.214,
+  -0.341,
+  -0.084
+ ],
+ "c Gemma only minus lp_LB any_vs_none": [
+  -0.164,
+  -0.203,
+  -0.124
+ ]
+}

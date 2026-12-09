@@ -1,0 +1,113 @@
+{
+ "n": 1077,
+ "arms": {
+  "a_DINO": {
+   "macroF1": 0.4885,
+   "f1_by_class": [
+    0.56,
+    0.469,
+    0.104,
+    0.821
+   ],
+   "auc_major_vs_minor": 0.7814,
+   "auc_any_vs_none": 0.7242
+  },
+  "b_DINO+Gemma": {
+   "macroF1": 0.4652,
+   "f1_by_class": [
+    0.587,
+    0.506,
+    0.12,
+    0.648
+   ],
+   "auc_major_vs_minor": 0.7071,
+   "auc_any_vs_none": 0.7399
+  },
+  "c_Gemma_only": {
+   "macroF1": 0.2631,
+   "f1_by_class": [
+    0.535,
+    0.247,
+    0.067,
+    0.203
+   ],
+   "auc_major_vs_minor": 0.5968,
+   "auc_any_vs_none": 0.6233
+  }
+ },
+ "diff_b_minus_a": {
+  "macroF1": {
+   "diff": -0.0233,
+   "ci95": [
+    -0.0464,
+    -0.0015
+   ]
+  },
+  "auc_major_vs_minor": {
+   "diff": -0.0744,
+   "ci95": [
+    -0.1566,
+    -0.0064
+   ]
+  },
+  "auc_any_vs_none": {
+   "diff": 0.0157,
+   "ci95": [
+    0.0026,
+    0.0287
+   ]
+  }
+ },
+ "question_auc": {
+  "q_roof_intact": {
+   "major_vs_minor": 0.511,
+   "any_vs_none": 0.514,
+   "mean_p_yes_by_class": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "q_partial_collapse": {
+   "major_vs_minor": 0.624,
+   "any_vs_none": 0.574,
+   "mean_p_yes_by_class": [
+    0.99,
+    0.99,
+    0.99,
+    0.99
+   ]
+  },
+  "q_gone": {
+   "major_vs_minor": 0.546,
+   "any_vs_none": 0.536,
+   "mean_p_yes_by_class": [
+    0.82,
+    0.82,
+    0.83,
+    0.83
+   ]
+  },
+  "q_debris": {
+   "major_vs_minor": 0.639,
+   "any_vs_none": 0.603,
+   "mean_p_yes_by_class": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "q_roof_changed": {
+   "major_vs_minor": 0.596,
+   "any_vs_none": 0.565,
+   "mean_p_yes_by_class": [
+    0.54,
+    0.56,
+    0.6,
+    0.62
+   ]
+  }
+ }
+}
