@@ -80,6 +80,8 @@ Read the PLAN first; it explains every script in the folder.
 | Methods: house detection (GGS 680) | `08_yolo_houses_roads_clouds_GGS680` | `train_yolo_house.py`, `house_yolo_dataset.py`, `GGS680_final_notebook.ipynb` |
 | Methods: agentic co-scientist | `03_agentic_coscientist` | `agent.py` (loop), `tools.py` (DINO tools), `data_apis.py` (elevation, flood zone, OSM, SAR) |
 | Results: scores, CIs, figures | `02_gemma_vlm_versions_ABC` | `vlm_score.py`, `report.py`, `vitg_compare.py`, `paper_figures.py` |
+| Results: label-probability calibration (added for CSI/CSS 671, exploratory) | `02_gemma_vlm_versions_ABC` | `calibration.py` → `results/gemma_vlm/calibration.json` |
+| Figure 1, redrawn pipeline diagram (added for CSI/CSS 671) | `02_gemma_vlm_versions_ABC` | `fig_pipeline.py` → `figures/fig_pipeline.png` |
 | Results: agent | `03_agentic_coscientist` | `hypotheses.jsonl`, `transcripts/`, `PLAN.md` (H1–H6 results) |
 | Final sealed test (not yet run) | `01_dinov2_damage_classifier` | `test_dirt.py` |
 
