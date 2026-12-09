@@ -1,9 +1,0 @@
-n 1077
-lp_vg 0.622  lp 0.612  diff +0.010 [-0.018, 0.038]
-   lp_vg     F1 none/minor/major/destroyed [0.729, 0.603, 0.261, 0.895]  per area [0.59, 0.566, 0.621]
-   lp        F1 none/minor/major/destroyed [0.718, 0.588, 0.227, 0.915]  per area [0.482, 0.586, 0.586]
-   chosen C {'Boone': 0.0003, 'LCSO': 0.0001, 'TFD': 0.0001}
-lp_LB_vg 0.637  lp_LB 0.636  diff +0.001 [-0.04, 0.039]
-   lp_LB_vg  F1 none/minor/major/destroyed [0.745, 0.622, 0.274, 0.905]  per area [0.557, 0.597, 0.625]
-   lp_LB     F1 none/minor/major/destroyed [0.732, 0.608, 0.271, 0.931]  per area [0.411, 0.622, 0.652]
-   chosen C {'Boone': 0.003, 'LCSO': 0.0003, 'TFD': 0.0003}

@@ -2,15 +2,15 @@
 
 Justin Rogers · M.S. Computational Science, George Mason University · Fall 2026
 
-Coursework repository for **GGS 662 Agentic GeoAI** (the paper and agent in this repo), with the house, cloud and road
+Coursework code for **GGS 662 Agentic GeoAI** (the damage models and agent in this repo), with the house, cloud and road
 detection work from **GGS 680** in [`code/08_yolo_houses_roads_clouds_GGS680/`](code/08_yolo_houses_roads_clouds_GGS680/).
 
 Can a vision language model (Gemma 4) learn to grade building damage from before and after satellite images, and how
 does it compare with DINOv2 features and a linear classifier? Hurricane Ian, Fort Myers Beach, 1,077 labeled houses
 in three areas, each area held out in turn. A Gemma co-scientist agent then tests hypotheses about the classifier's errors.
 
-**This repository holds code, small result files, the paper, figures and slides. It holds no imagery, labels or model
-weights.** Every dataset and model is linked in [Data sources](#data-sources-not-included) and [Models](#models-not-included).
+**This repository holds code and links to the data. It holds no paper, slides, figures, result files, imagery, labels
+or model weights.** Every dataset and model is linked in [Data sources](#data-sources-not-included) and [Models](#models-not-included).
 
 ---
 
@@ -18,12 +18,9 @@ weights.** Every dataset and model is linked in [Data sources](#data-sources-not
 
 | I want to… | Go to |
 |---|---|
-| Read the paper | [`paper/JustinRogers_GGS662_ImageChangeDetection.docx`](paper/) |
-| See the slides | [`presentation/Swipe_PAPER.pdf`](presentation/) |
-| See the figures | [`figures/`](figures/) |
-| Read the literature review (47 checked references) | [`literature/literature_review.md`](literature/literature_review.md) |
 | See the agent's hypotheses and transcripts | [`code/03_agentic_coscientist/`](code/03_agentic_coscientist/) |
-| Check a number in the paper | [`results/`](results/) and [`figures/fig_results_panel_numbers.csv`](figures/fig_results_panel_numbers.csv) |
+| Find the code for a section of the paper | [Paper section → code](#paper-section--code) |
+| Get the data | [Data sources](#data-sources-not-included) and [Models](#models-not-included) |
 
 ## Headline results (held-out areas, four-class macro-F1)
 
@@ -46,11 +43,6 @@ output is in this repository.
 
 ```
 GGS662_ImageChangeDetection/
-├── paper/            final paper (.docx)
-├── presentation/     slide deck (.pptx, .pdf) and the script that builds it
-├── figures/          Figure 1 pipeline diagram, Figure 2 results panel, Figure 3 map panel (+ numbers CSV)
-├── literature/       literature review with verified references
-├── results/          small result files: per-model reports, Gemma class probabilities, cloud test, agent outputs
 └── code/
     ├── 01_dinov2_damage_classifier/   DINOv2 features + linear classifier, fine-tuning, extra layers (SAR, clouds, roads, DPM)
     ├── 02_gemma_vlm_versions_ABC/     Gemma Versions A, B, C: data prep, training, scoring, paper figures
@@ -59,7 +51,8 @@ GGS662_ImageChangeDetection/
     ├── 05_cloud_segmentation_hrc/     DINOv2 cloud segmentation on HRC_WHU vs MSCFF (cloud IoU 0.922 vs 0.903)
     ├── 06_zero_shot_vlm/              first zero-shot Gemma test
     ├── 07_classical_image_processing/ Canny edges, Gabor texture, dark-channel de-hazing
-    └── 08_yolo_houses_roads_clouds_GGS680/  YOLO26 house / cloud segmentation, OSM roads, GGS 680 final notebook
+    ├── 08_yolo_houses_roads_clouds_GGS680/  YOLO26 house / cloud segmentation, OSM roads, GGS 680 final notebook
+    └── 09_slide_deck/                 script that builds the slide deck
 ```
 
 Each experiment folder has a `PLAN.md`. Every arm was written there **before** it ran, with its result appended after.
@@ -80,8 +73,8 @@ Read the PLAN first; it explains every script in the folder.
 | Methods: house detection (GGS 680) | `08_yolo_houses_roads_clouds_GGS680` | `train_yolo_house.py`, `house_yolo_dataset.py`, `GGS680_final_notebook.ipynb` |
 | Methods: agentic co-scientist | `03_agentic_coscientist` | `agent.py` (loop), `tools.py` (DINO tools), `data_apis.py` (elevation, flood zone, OSM, SAR) |
 | Results: scores, CIs, figures | `02_gemma_vlm_versions_ABC` | `vlm_score.py`, `report.py`, `vitg_compare.py`, `paper_figures.py` |
-| Results: label-probability calibration (added for CSI/CSS 671, exploratory) | `02_gemma_vlm_versions_ABC` | `calibration.py` → `results/gemma_vlm/calibration.json` |
-| Figure 1, redrawn pipeline diagram (added for CSI/CSS 671) | `02_gemma_vlm_versions_ABC` | `fig_pipeline.py` → `figures/fig_pipeline.png` |
+| Results: label-probability calibration (added for CSI/CSS 671, exploratory) | `02_gemma_vlm_versions_ABC` | `calibration.py` (writes `out/calibration.json`) |
+| Figure 1, redrawn pipeline diagram (added for CSI/CSS 671) | `02_gemma_vlm_versions_ABC` | `fig_pipeline.py` (writes `figures/paper/fig_pipeline.png`) |
 | Results: agent | `03_agentic_coscientist` | `hypotheses.jsonl`, `transcripts/`, `PLAN.md` (H1–H6 results) |
 | Final sealed test (not yet run) | `01_dinov2_damage_classifier` | `test_dirt.py` |
 
@@ -136,12 +129,13 @@ Trained adapters and projectors (`*.safetensors`) are not included; re-create th
 - Imagery, labels, SAR and other data: licenses and size (tens of GB); linked above.
 - Model weights and trained adapters: size; linked above or re-created by the scripts.
 - Anything from the sealed DIRT area.
+- The paper, slides, literature review, figures and result files: the scripts re-create the figures and results.
 - Old drafts and backups (`*.bak*`), logs and caches.
 - `school/scripts/` (`seal_data.py`, `build_final_nb.py`): tools for an earlier data layout whose paths no longer exist.
 
 ## Citing
 
-Rogers, J. (2026). *Image change detection using Gemma 4: Code, results and paper* [Computer software]. GitHub.
+Rogers, J. (2026). *Image change detection using Gemma 4: Code and data links* [Computer software]. GitHub.
 <https://github.com/Jrog378/changeDetection>
 
 ## AI use
