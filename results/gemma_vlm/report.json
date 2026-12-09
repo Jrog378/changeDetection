@@ -1,0 +1,1276 @@
+{
+ "vlm31_0": {
+  "areas": [
+   "Boone",
+   "LCSO",
+   "TFD"
+  ],
+  "pooled": {
+   "n": 1077,
+   "macroF1_4": 0.045,
+   "acc": 0.0826,
+   "f1_by_class": [
+    0.0,
+    0.0,
+    0.016,
+    0.164
+   ],
+   "auc": {
+    "damaged vs intact": 0.809,
+    "any damage vs none": 0.69,
+    "major vs minor": 0.457,
+    "major+destroyed vs minor": 0.557,
+    "destroyed vs major": 0.805
+   },
+   "confusion": [
+    [
+     0,
+     0,
+     75,
+     528
+    ],
+    [
+     0,
+     0,
+     15,
+     337
+    ],
+    [
+     0,
+     0,
+     1,
+     33
+    ],
+    [
+     0,
+     0,
+     0,
+     88
+    ]
+   ],
+   "ci95": [
+    0.0355,
+    0.0569
+   ]
+  },
+  "by_area": {
+   "Boone": {
+    "n": 286,
+    "macroF1_4": 0.0081,
+    "acc": 0.014,
+    "f1_by_class": [
+     0.0,
+     0.0,
+     0.0,
+     0.033
+    ],
+    "auc": {
+     "damaged vs intact": 0.863,
+     "any damage vs none": 0.705,
+     "major vs minor": 0.5,
+     "major+destroyed vs minor": 0.662,
+     "destroyed vs major": 0.75
+    },
+    "confusion": [
+     [
+      0,
+      0,
+      39,
+      195
+     ],
+     [
+      0,
+      0,
+      5,
+      40
+     ],
+     [
+      0,
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      0,
+      4
+     ]
+    ]
+   },
+   "LCSO": {
+    "n": 509,
+    "macroF1_4": 0.0513,
+    "acc": 0.1081,
+    "f1_by_class": [
+     0.0,
+     0.0,
+     0.0,
+     0.205
+    ],
+    "auc": {
+     "damaged vs intact": 0.795,
+     "any damage vs none": 0.673,
+     "major vs minor": 0.496,
+     "major+destroyed vs minor": 0.554,
+     "destroyed vs major": 0.82
+    },
+    "confusion": [
+     [
+      0,
+      0,
+      22,
+      215
+     ],
+     [
+      0,
+      0,
+      6,
+      194
+     ],
+     [
+      0,
+      0,
+      0,
+      17
+     ],
+     [
+      0,
+      0,
+      0,
+      55
+     ]
+    ]
+   },
+   "TFD": {
+    "n": 282,
+    "macroF1_4": 0.0648,
+    "acc": 0.1064,
+    "f1_by_class": [
+     0.0,
+     0.0,
+     0.061,
+     0.199
+    ],
+    "auc": {
+     "damaged vs intact": 0.772,
+     "any damage vs none": 0.658,
+     "major vs minor": 0.399,
+     "major+destroyed vs minor": 0.532,
+     "destroyed vs major": 0.788
+    },
+    "confusion": [
+     [
+      0,
+      0,
+      14,
+      118
+     ],
+     [
+      0,
+      0,
+      4,
+      103
+     ],
+     [
+      0,
+      0,
+      1,
+      13
+     ],
+     [
+      0,
+      0,
+      0,
+      29
+     ]
+    ]
+   }
+  },
+  "lp_LB": {
+   "pooled": {
+    "n": 1077,
+    "macroF1_4": 0.6357,
+    "acc": 0.6908,
+    "f1_by_class": [
+     0.732,
+     0.608,
+     0.271,
+     0.931
+    ],
+    "auc": {
+     "damaged vs intact": 0.954,
+     "any damage vs none": 0.787,
+     "major vs minor": 0.808,
+     "major+destroyed vs minor": 0.936,
+     "destroyed vs major": 0.947
+    },
+    "confusion": [
+     [
+      418,
+      171,
+      14,
+      0
+     ],
+     [
+      110,
+      237,
+      3,
+      2
+     ],
+     [
+      9,
+      14,
+      8,
+      3
+     ],
+     [
+      2,
+      5,
+      0,
+      81
+     ]
+    ]
+   },
+   "by_area": {
+    "Boone": {
+     "n": 286,
+     "macroF1_4": 0.4107,
+     "acc": 0.7413,
+     "f1_by_class": [
+      0.839,
+      0.404,
+      0.0,
+      0.4
+     ],
+     "auc": {
+      "damaged vs intact": 0.944,
+      "any damage vs none": 0.662,
+      "major vs minor": 0.919,
+      "major+destroyed vs minor": 0.924,
+      "destroyed vs major": 0.833
+     },
+     "confusion": [
+      [
+       188,
+       44,
+       2,
+       0
+      ],
+      [
+       22,
+       23,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    "LCSO": {
+     "n": 509,
+     "macroF1_4": 0.6225,
+     "acc": 0.6601,
+     "f1_by_class": [
+      0.609,
+      0.658,
+      0.258,
+      0.964
+     ],
+     "auc": {
+      "damaged vs intact": 0.959,
+      "any damage vs none": 0.781,
+      "major vs minor": 0.749,
+      "major+destroyed vs minor": 0.94,
+      "destroyed vs major": 0.993
+     },
+     "confusion": [
+      [
+       124,
+       104,
+       9,
+       0
+      ],
+      [
+       44,
+       154,
+       1,
+       1
+      ],
+      [
+       2,
+       9,
+       4,
+       2
+      ],
+      [
+       0,
+       1,
+       0,
+       54
+      ]
+     ]
+    },
+    "TFD": {
+     "n": 282,
+     "macroF1_4": 0.652,
+     "acc": 0.695,
+     "f1_by_class": [
+      0.739,
+      0.609,
+      0.348,
+      0.912
+     ],
+     "auc": {
+      "damaged vs intact": 0.953,
+      "any damage vs none": 0.799,
+      "major vs minor": 0.838,
+      "major+destroyed vs minor": 0.928,
+      "destroyed vs major": 0.933
+     },
+     "confusion": [
+      [
+       106,
+       23,
+       3,
+       0
+      ],
+      [
+       44,
+       60,
+       2,
+       1
+      ],
+      [
+       5,
+       4,
+       4,
+       1
+      ],
+      [
+       0,
+       3,
+       0,
+       26
+      ]
+     ]
+    }
+   }
+  },
+  "minus_lp_LB": {
+   "diff": -0.5907,
+   "ci95": [
+    -0.6316,
+    -0.5472
+   ],
+   "auc": {
+    "damaged vs intact": {
+     "diff": -0.146,
+     "ci95": [
+      -0.174,
+      -0.117
+     ]
+    },
+    "any damage vs none": {
+     "diff": -0.097,
+     "ci95": [
+      -0.132,
+      -0.064
+     ]
+    },
+    "major vs minor": {
+     "diff": -0.351,
+     "ci95": [
+      -0.498,
+      -0.199
+     ]
+    },
+    "major+destroyed vs minor": {
+     "diff": -0.379,
+     "ci95": [
+      -0.437,
+      -0.324
+     ]
+    },
+    "destroyed vs major": {
+     "diff": -0.142,
+     "ci95": [
+      -0.233,
+      -0.055
+     ]
+    }
+   }
+  },
+  "ft_ES": {
+   "pooled": {
+    "n": 1077,
+    "macroF1_4": 0.6336,
+    "acc": 0.6955,
+    "f1_by_class": [
+     0.747,
+     0.59,
+     0.286,
+     0.911
+    ],
+    "auc": {
+     "damaged vs intact": 0.973,
+     "any damage vs none": 0.797,
+     "major vs minor": 0.799,
+     "major+destroyed vs minor": 0.938,
+     "destroyed vs major": 0.95
+    },
+    "confusion": [
+     [
+      442,
+      148,
+      9,
+      4
+     ],
+     [
+      130,
+      217,
+      4,
+      1
+     ],
+     [
+      8,
+      13,
+      8,
+      5
+     ],
+     [
+      0,
+      5,
+      1,
+      82
+     ]
+    ]
+   },
+   "by_area": {
+    "Boone": {
+     "n": 286,
+     "macroF1_4": 0.4583,
+     "acc": 0.7762,
+     "f1_by_class": [
+      0.869,
+      0.364,
+      0.0,
+      0.6
+     ],
+     "auc": {
+      "damaged vs intact": 0.967,
+      "any damage vs none": 0.697,
+      "major vs minor": 0.867,
+      "major+destroyed vs minor": 0.905,
+      "destroyed vs major": 0.75
+     },
+     "confusion": [
+      [
+       203,
+       26,
+       3,
+       2
+      ],
+      [
+       28,
+       16,
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       3
+      ]
+     ]
+    },
+    "LCSO": {
+     "n": 509,
+     "macroF1_4": 0.5957,
+     "acc": 0.6523,
+     "f1_by_class": [
+      0.628,
+      0.624,
+      0.2,
+      0.931
+     ],
+     "auc": {
+      "damaged vs intact": 0.973,
+      "any damage vs none": 0.783,
+      "major vs minor": 0.749,
+      "major+destroyed vs minor": 0.941,
+      "destroyed vs major": 0.993
+     },
+     "confusion": [
+      [
+       136,
+       98,
+       1,
+       2
+      ],
+      [
+       59,
+       140,
+       0,
+       1
+      ],
+      [
+       1,
+       10,
+       2,
+       4
+      ],
+      [
+       0,
+       1,
+       0,
+       54
+      ]
+     ]
+    },
+    "TFD": {
+     "n": 282,
+     "macroF1_4": 0.6709,
+     "acc": 0.6915,
+     "f1_by_class": [
+      0.728,
+      0.616,
+      0.414,
+      0.926
+     ],
+     "auc": {
+      "damaged vs intact": 0.96,
+      "any damage vs none": 0.801,
+      "major vs minor": 0.898,
+      "major+destroyed vs minor": 0.949,
+      "destroyed vs major": 0.951
+     },
+     "confusion": [
+      [
+       103,
+       24,
+       5,
+       0
+      ],
+      [
+       43,
+       61,
+       3,
+       0
+      ],
+      [
+       5,
+       3,
+       6,
+       0
+      ],
+      [
+       0,
+       3,
+       1,
+       25
+      ]
+     ]
+    }
+   }
+  },
+  "minus_ft_ES": {
+   "diff": -0.5887,
+   "ci95": [
+    -0.6363,
+    -0.5422
+   ],
+   "auc": {
+    "damaged vs intact": {
+     "diff": -0.164,
+     "ci95": [
+      -0.19,
+      -0.139
+     ]
+    },
+    "any damage vs none": {
+     "diff": -0.106,
+     "ci95": [
+      -0.141,
+      -0.073
+     ]
+    },
+    "major vs minor": {
+     "diff": -0.341,
+     "ci95": [
+      -0.493,
+      -0.185
+     ]
+    },
+    "major+destroyed vs minor": {
+     "diff": -0.381,
+     "ci95": [
+      -0.441,
+      -0.324
+     ]
+    },
+    "destroyed vs major": {
+     "diff": -0.145,
+     "ci95": [
+      -0.242,
+      -0.057
+     ]
+    }
+   }
+  }
+ },
+ "vlm31_V": {
+  "areas": [
+   "Boone",
+   "LCSO",
+   "TFD"
+  ],
+  "pooled": {
+   "n": 1077,
+   "macroF1_4": 0.3875,
+   "acc": 0.5246,
+   "f1_by_class": [
+    0.714,
+    0.325,
+    0.098,
+    0.413
+   ],
+   "auc": {
+    "damaged vs intact": 0.873,
+    "any damage vs none": 0.745,
+    "major vs minor": 0.674,
+    "major+destroyed vs minor": 0.782,
+    "destroyed vs major": 0.763
+   },
+   "confusion": [
+    [
+     435,
+     46,
+     94,
+     28
+    ],
+    [
+     151,
+     79,
+     98,
+     24
+    ],
+    [
+     9,
+     6,
+     13,
+     6
+    ],
+    [
+     20,
+     3,
+     27,
+     38
+    ]
+   ],
+   "ci95": [
+    0.3532,
+    0.4182
+   ]
+  },
+  "by_area": {
+   "Boone": {
+    "n": 286,
+    "macroF1_4": 0.5334,
+    "acc": 0.7937,
+    "f1_by_class": [
+     0.883,
+     0.361,
+     0.222,
+     0.667
+    ],
+    "auc": {
+     "damaged vs intact": 0.974,
+     "any damage vs none": 0.715,
+     "major vs minor": 0.807,
+     "major+destroyed vs minor": 0.905,
+     "destroyed vs major": 1.0
+    },
+    "confusion": [
+     [
+      208,
+      21,
+      3,
+      2
+     ],
+     [
+      29,
+      15,
+      1,
+      0
+     ],
+     [
+      0,
+      2,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      3
+     ]
+    ]
+   },
+   "LCSO": {
+    "n": 509,
+    "macroF1_4": 0.1837,
+    "acc": 0.2711,
+    "f1_by_class": [
+     0.517,
+     0.0,
+     0.036,
+     0.182
+    ],
+    "auc": {
+     "damaged vs intact": 0.622,
+     "any damage vs none": 0.574,
+     "major vs minor": 0.598,
+     "major+destroyed vs minor": 0.606,
+     "destroyed vs major": 0.465
+    },
+    "confusion": [
+     [
+      123,
+      0,
+      88,
+      26
+     ],
+     [
+      88,
+      0,
+      88,
+      24
+     ],
+     [
+      8,
+      0,
+      4,
+      5
+     ],
+     [
+      20,
+      0,
+      24,
+      11
+     ]
+    ]
+   },
+   "TFD": {
+    "n": 282,
+    "macroF1_4": 0.6829,
+    "acc": 0.7092,
+    "f1_by_class": [
+     0.768,
+     0.631,
+     0.444,
+     0.889
+    ],
+    "auc": {
+     "damaged vs intact": 0.976,
+     "any damage vs none": 0.855,
+     "major vs minor": 0.842,
+     "major+destroyed vs minor": 0.937,
+     "destroyed vs major": 0.941
+    },
+    "confusion": [
+     [
+      104,
+      25,
+      3,
+      0
+     ],
+     [
+      34,
+      64,
+      9,
+      0
+     ],
+     [
+      1,
+      4,
+      8,
+      1
+     ],
+     [
+      0,
+      3,
+      2,
+      24
+     ]
+    ]
+   }
+  },
+  "lp_LB": {
+   "pooled": {
+    "n": 1077,
+    "macroF1_4": 0.6357,
+    "acc": 0.6908,
+    "f1_by_class": [
+     0.732,
+     0.608,
+     0.271,
+     0.931
+    ],
+    "auc": {
+     "damaged vs intact": 0.954,
+     "any damage vs none": 0.787,
+     "major vs minor": 0.808,
+     "major+destroyed vs minor": 0.936,
+     "destroyed vs major": 0.947
+    },
+    "confusion": [
+     [
+      418,
+      171,
+      14,
+      0
+     ],
+     [
+      110,
+      237,
+      3,
+      2
+     ],
+     [
+      9,
+      14,
+      8,
+      3
+     ],
+     [
+      2,
+      5,
+      0,
+      81
+     ]
+    ]
+   },
+   "by_area": {
+    "Boone": {
+     "n": 286,
+     "macroF1_4": 0.4107,
+     "acc": 0.7413,
+     "f1_by_class": [
+      0.839,
+      0.404,
+      0.0,
+      0.4
+     ],
+     "auc": {
+      "damaged vs intact": 0.944,
+      "any damage vs none": 0.662,
+      "major vs minor": 0.919,
+      "major+destroyed vs minor": 0.924,
+      "destroyed vs major": 0.833
+     },
+     "confusion": [
+      [
+       188,
+       44,
+       2,
+       0
+      ],
+      [
+       22,
+       23,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       1,
+       0,
+       1
+      ]
+     ]
+    },
+    "LCSO": {
+     "n": 509,
+     "macroF1_4": 0.6225,
+     "acc": 0.6601,
+     "f1_by_class": [
+      0.609,
+      0.658,
+      0.258,
+      0.964
+     ],
+     "auc": {
+      "damaged vs intact": 0.959,
+      "any damage vs none": 0.781,
+      "major vs minor": 0.749,
+      "major+destroyed vs minor": 0.94,
+      "destroyed vs major": 0.993
+     },
+     "confusion": [
+      [
+       124,
+       104,
+       9,
+       0
+      ],
+      [
+       44,
+       154,
+       1,
+       1
+      ],
+      [
+       2,
+       9,
+       4,
+       2
+      ],
+      [
+       0,
+       1,
+       0,
+       54
+      ]
+     ]
+    },
+    "TFD": {
+     "n": 282,
+     "macroF1_4": 0.652,
+     "acc": 0.695,
+     "f1_by_class": [
+      0.739,
+      0.609,
+      0.348,
+      0.912
+     ],
+     "auc": {
+      "damaged vs intact": 0.953,
+      "any damage vs none": 0.799,
+      "major vs minor": 0.838,
+      "major+destroyed vs minor": 0.928,
+      "destroyed vs major": 0.933
+     },
+     "confusion": [
+      [
+       106,
+       23,
+       3,
+       0
+      ],
+      [
+       44,
+       60,
+       2,
+       1
+      ],
+      [
+       5,
+       4,
+       4,
+       1
+      ],
+      [
+       0,
+       3,
+       0,
+       26
+      ]
+     ]
+    }
+   }
+  },
+  "minus_lp_LB": {
+   "diff": -0.2481,
+   "ci95": [
+    -0.3,
+    -0.1979
+   ],
+   "auc": {
+    "damaged vs intact": {
+     "diff": -0.082,
+     "ci95": [
+      -0.114,
+      -0.05
+     ]
+    },
+    "any damage vs none": {
+     "diff": -0.043,
+     "ci95": [
+      -0.079,
+      -0.009
+     ]
+    },
+    "major vs minor": {
+     "diff": -0.135,
+     "ci95": [
+      -0.259,
+      -0.005
+     ]
+    },
+    "major+destroyed vs minor": {
+     "diff": -0.154,
+     "ci95": [
+      -0.201,
+      -0.104
+     ]
+    },
+    "destroyed vs major": {
+     "diff": -0.183,
+     "ci95": [
+      -0.276,
+      -0.1
+     ]
+    }
+   }
+  },
+  "ft_ES": {
+   "pooled": {
+    "n": 1077,
+    "macroF1_4": 0.6336,
+    "acc": 0.6955,
+    "f1_by_class": [
+     0.747,
+     0.59,
+     0.286,
+     0.911
+    ],
+    "auc": {
+     "damaged vs intact": 0.973,
+     "any damage vs none": 0.797,
+     "major vs minor": 0.799,
+     "major+destroyed vs minor": 0.938,
+     "destroyed vs major": 0.95
+    },
+    "confusion": [
+     [
+      442,
+      148,
+      9,
+      4
+     ],
+     [
+      130,
+      217,
+      4,
+      1
+     ],
+     [
+      8,
+      13,
+      8,
+      5
+     ],
+     [
+      0,
+      5,
+      1,
+      82
+     ]
+    ]
+   },
+   "by_area": {
+    "Boone": {
+     "n": 286,
+     "macroF1_4": 0.4583,
+     "acc": 0.7762,
+     "f1_by_class": [
+      0.869,
+      0.364,
+      0.0,
+      0.6
+     ],
+     "auc": {
+      "damaged vs intact": 0.967,
+      "any damage vs none": 0.697,
+      "major vs minor": 0.867,
+      "major+destroyed vs minor": 0.905,
+      "destroyed vs major": 0.75
+     },
+     "confusion": [
+      [
+       203,
+       26,
+       3,
+       2
+      ],
+      [
+       28,
+       16,
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       0,
+       3
+      ]
+     ]
+    },
+    "LCSO": {
+     "n": 509,
+     "macroF1_4": 0.5957,
+     "acc": 0.6523,
+     "f1_by_class": [
+      0.628,
+      0.624,
+      0.2,
+      0.931
+     ],
+     "auc": {
+      "damaged vs intact": 0.973,
+      "any damage vs none": 0.783,
+      "major vs minor": 0.749,
+      "major+destroyed vs minor": 0.941,
+      "destroyed vs major": 0.993
+     },
+     "confusion": [
+      [
+       136,
+       98,
+       1,
+       2
+      ],
+      [
+       59,
+       140,
+       0,
+       1
+      ],
+      [
+       1,
+       10,
+       2,
+       4
+      ],
+      [
+       0,
+       1,
+       0,
+       54
+      ]
+     ]
+    },
+    "TFD": {
+     "n": 282,
+     "macroF1_4": 0.6709,
+     "acc": 0.6915,
+     "f1_by_class": [
+      0.728,
+      0.616,
+      0.414,
+      0.926
+     ],
+     "auc": {
+      "damaged vs intact": 0.96,
+      "any damage vs none": 0.801,
+      "major vs minor": 0.898,
+      "major+destroyed vs minor": 0.949,
+      "destroyed vs major": 0.951
+     },
+     "confusion": [
+      [
+       103,
+       24,
+       5,
+       0
+      ],
+      [
+       43,
+       61,
+       3,
+       0
+      ],
+      [
+       5,
+       3,
+       6,
+       0
+      ],
+      [
+       0,
+       3,
+       1,
+       25
+      ]
+     ]
+    }
+   }
+  },
+  "minus_ft_ES": {
+   "diff": -0.2461,
+   "ci95": [
+    -0.3,
+    -0.1942
+   ],
+   "auc": {
+    "damaged vs intact": {
+     "diff": -0.1,
+     "ci95": [
+      -0.13,
+      -0.071
+     ]
+    },
+    "any damage vs none": {
+     "diff": -0.052,
+     "ci95": [
+      -0.088,
+      -0.018
+     ]
+    },
+    "major vs minor": {
+     "diff": -0.125,
+     "ci95": [
+      -0.258,
+      0.014
+     ]
+    },
+    "major+destroyed vs minor": {
+     "diff": -0.156,
+     "ci95": [
+      -0.208,
+      -0.103
+     ]
+    },
+    "destroyed vs major": {
+     "diff": -0.186,
+     "ci95": [
+      -0.294,
+      -0.09
+     ]
+    }
+   }
+  }
+ }
+}
